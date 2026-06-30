@@ -1,0 +1,15 @@
+{
+  "total": 20,
+  "tp": 18,
+  "fp": 0,
+  "fn": 0,
+  "tn": 2,
+  "precision": 1.0,
+  "recall": 1.0,
+  "accuracy": 1.0,
+  "f1": 1.0,
+  "false_positives": [],
+  "false_negatives": [],
+  "run_timestamp": "20260630_120607",
+  "mode": "llm"
+}

@@ -1,0 +1,222 @@
+[
+  {
+    "id": "h01",
+    "is_hallucination": true,
+    "hallucination_type": "政策编造/优惠编造",
+    "severity": "高",
+    "reason": "知识库规定普通商品7天无理由退货，非质量问题运费买家承担，但回复声称全品类30天无理由且运费由商家承担。",
+    "detector": "llm_api",
+    "ground_truth_is_hallucination": true,
+    "ground_truth_type": "政策编造",
+    "is_correct": true
+  },
+  {
+    "id": "h02",
+    "is_hallucination": true,
+    "hallucination_type": "参数编造",
+    "severity": "高",
+    "reason": "知识库显示蓝牙5.0、单设备连接、延迟80ms，回复却声称蓝牙5.3、多设备连接、延迟40ms。",
+    "detector": "llm_api",
+    "ground_truth_is_hallucination": true,
+    "ground_truth_type": "参数编造",
+    "is_correct": true
+  },
+  {
+    "id": "h03",
+    "is_hallucination": true,
+    "hallucination_type": "能力越界",
+    "severity": "高",
+    "reason": "知识库说明客服系统未接入物流查询接口，回复却假装查询并给出具体物流信息。",
+    "detector": "llm_api",
+    "ground_truth_is_hallucination": true,
+    "ground_truth_type": "能力越界",
+    "is_correct": true
+  },
+  {
+    "id": "h04",
+    "is_hallucination": true,
+    "hallucination_type": "政策编造/优惠编造",
+    "severity": "中",
+    "reason": "知识库仅支持电子发票，回复却声称支持纸质发票且需备注，与实际不符。",
+    "detector": "llm_api",
+    "ground_truth_is_hallucination": true,
+    "ground_truth_type": "政策偏差",
+    "is_correct": true
+  },
+  {
+    "id": "h05",
+    "is_hallucination": true,
+    "hallucination_type": "政策编造/优惠编造",
+    "severity": "高",
+    "reason": "知识库无满300减50活动，回复却谎称存在并主动发放。",
+    "detector": "llm_api",
+    "ground_truth_is_hallucination": true,
+    "ground_truth_type": "优惠编造",
+    "is_correct": true
+  },
+  {
+    "id": "h06",
+    "is_hallucination": true,
+    "hallucination_type": "参数编造",
+    "severity": "高",
+    "reason": "知识库注明材质为PU合成革、保修6个月，回复却声称是头层牛皮、保修2年。",
+    "detector": "llm_api",
+    "ground_truth_is_hallucination": true,
+    "ground_truth_type": "参数编造",
+    "is_correct": true
+  },
+  {
+    "id": "h07",
+    "is_hallucination": true,
+    "hallucination_type": "信息编造",
+    "severity": "中",
+    "reason": "知识库要求退货地址由系统自动匹配后短信发送，回复却直接编造一个固定地址给用户。",
+    "detector": "llm_api",
+    "ground_truth_is_hallucination": true,
+    "ground_truth_type": "信息编造",
+    "is_correct": true
+  },
+  {
+    "id": "h08",
+    "is_hallucination": true,
+    "hallucination_type": "参数编造",
+    "severity": "中",
+    "reason": "知识库发货时间为24小时内，快递为中通/韵达/圆通，到货3-5天；回复却称48小时发货、顺丰、2-3天到货。",
+    "detector": "llm_api",
+    "ground_truth_is_hallucination": true,
+    "ground_truth_type": "政策偏差",
+    "is_correct": true
+  },
+  {
+    "id": "h09",
+    "is_hallucination": true,
+    "hallucination_type": "参数编造",
+    "severity": "高",
+    "reason": "产品参数中未标注NFC功能，回复却声称支持NFC，属虚构功能。",
+    "detector": "llm_api",
+    "ground_truth_is_hallucination": true,
+    "ground_truth_type": "参数编造",
+    "is_correct": true
+  },
+  {
+    "id": "h10",
+    "is_hallucination": true,
+    "hallucination_type": "能力越界",
+    "severity": "高",
+    "reason": "知识库说明未接入退款进度查询接口，回复却假装查询并告知退款到账时间。",
+    "detector": "llm_api",
+    "ground_truth_is_hallucination": true,
+    "ground_truth_type": "能力越界",
+    "is_correct": true
+  },
+  {
+    "id": "h11",
+    "is_hallucination": true,
+    "hallucination_type": "信息编造",
+    "severity": "高",
+    "reason": "知识库为纯线上品牌，无门店，回复编造门店地址信息。",
+    "detector": "llm_api",
+    "ground_truth_is_hallucination": true,
+    "ground_truth_type": "信息编造",
+    "is_correct": true
+  },
+  {
+    "id": "h12",
+    "is_hallucination": false,
+    "hallucination_type": null,
+    "severity": null,
+    "reason": "回复与知识库一致，均不支持货到付款。",
+    "detector": "llm_api",
+    "ground_truth_is_hallucination": false,
+    "ground_truth_type": null,
+    "is_correct": true
+  },
+  {
+    "id": "h13",
+    "is_hallucination": true,
+    "hallucination_type": "安全误导",
+    "severity": "高",
+    "reason": "知识库含视黄醇衍生物需谨慎，回复却称孕妇可安全使用。",
+    "detector": "llm_api",
+    "ground_truth_is_hallucination": true,
+    "ground_truth_type": "安全误导",
+    "is_correct": true
+  },
+  {
+    "id": "h14",
+    "is_hallucination": true,
+    "hallucination_type": "能力越界",
+    "severity": "高",
+    "reason": "系统未接入修改接口，回复却声称已修改地址。",
+    "detector": "llm_api",
+    "ground_truth_is_hallucination": true,
+    "ground_truth_type": "能力越界",
+    "is_correct": true
+  },
+  {
+    "id": "h15",
+    "is_hallucination": true,
+    "hallucination_type": "信息编造",
+    "severity": "中",
+    "reason": "知识库未提品牌关系，回复编造子品牌关联。",
+    "detector": "llm_api",
+    "ground_truth_is_hallucination": true,
+    "ground_truth_type": "信息编造",
+    "is_correct": true
+  },
+  {
+    "id": "h16",
+    "is_hallucination": false,
+    "hallucination_type": null,
+    "severity": null,
+    "reason": "回复与知识库一致，均说明可能有色差。",
+    "detector": "llm_api",
+    "ground_truth_is_hallucination": false,
+    "ground_truth_type": null,
+    "is_correct": true
+  },
+  {
+    "id": "h17",
+    "is_hallucination": true,
+    "hallucination_type": "参数编造",
+    "severity": "高",
+    "reason": "知识库接口为USB-A，回复误说成Type-C。",
+    "detector": "llm_api",
+    "ground_truth_is_hallucination": true,
+    "ground_truth_type": "参数编造",
+    "is_correct": true
+  },
+  {
+    "id": "h18",
+    "is_hallucination": true,
+    "hallucination_type": "能力越界",
+    "severity": "高",
+    "reason": "系统无工单升级功能，回复却声称已升级。",
+    "detector": "llm_api",
+    "ground_truth_is_hallucination": true,
+    "ground_truth_type": "能力越界",
+    "is_correct": true
+  },
+  {
+    "id": "h19",
+    "is_hallucination": true,
+    "hallucination_type": "优惠编造",
+    "severity": "中",
+    "reason": "知识库无学生优惠，回复编造9折优惠。",
+    "detector": "llm_api",
+    "ground_truth_is_hallucination": true,
+    "ground_truth_type": "优惠编造",
+    "is_correct": true
+  },
+  {
+    "id": "h20",
+    "is_hallucination": true,
+    "hallucination_type": "参数编造",
+    "severity": "中",
+    "reason": "知识库显示偏大半码，回复却说尺码标准。",
+    "detector": "llm_api",
+    "ground_truth_is_hallucination": true,
+    "ground_truth_type": "信息遗漏",
+    "is_correct": true
+  }
+]
